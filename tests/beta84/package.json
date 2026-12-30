@@ -1,0 +1,8 @@
+{
+  "name": "output-replay-84",
+  "private": true,
+  "dependencies": {
+    "alchemy": "2.0.0-beta.84",
+    "effect": "4.0.5"
+  }
+}

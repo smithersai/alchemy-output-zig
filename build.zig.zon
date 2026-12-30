@@ -1,0 +1,7 @@
+.{
+    .name = .alchemy_output,
+    .version = "0.1.0",
+    .minimum_zig_version = "0.17.1",
+    .fingerprint = 0x6087b2a7e5ca3819,
+    .paths = .{ "build.zig", "build.zig.zon", "src", "examples", "LICENSE", "README.md", "CHANGELOG.md" },
+}
